@@ -1,16 +1,32 @@
-## Hi there 👋
+# Morning, I'm Mocha373 📷
 
-<!--
-**Mocha373/Mocha373** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just building things. DevOps engineer.
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Stay curious. Writing from Minneapolis, MN.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🔭 Currently building a weekend experiment
+- ⚡ Enjoys fantasy books and notebooks
+
+## Off the clock
+
+- ⚡ I think naming things is the hard part.
+
+## When I'm not coding
+
+- Enjoys coffee
+- Trying to keep the plants alive
+
+## What I'm up to
+
+- 📍 Around Minneapolis, MN
+- 🧪 Exploring automation
+
+## Curious about
+
+- Python
+- self-hosting
+- testing
+
+_Happy coding!_
